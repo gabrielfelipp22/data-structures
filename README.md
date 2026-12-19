@@ -37,5 +37,7 @@ Estruturas-de-Dados/
 ---
 
 **Autor:** Gabriel Felipe  
+
 **Instituição:** Universidade Estadual da Paraíba (UEPB)  
+
 **Curso:** Ciência da Computação
